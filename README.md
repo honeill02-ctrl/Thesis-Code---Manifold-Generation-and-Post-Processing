@@ -62,6 +62,3 @@ pip install -r requirements.txt
 - `ImageResizeRecolour.py` runs as a normal Python script.
 - Paths in both scripts are currently configured for the original project directory structure and can be edited at the top of each file.
 
-## Citation
-
-If you reference this code in your thesis, cite this repository and commit hash used for your experiments.
